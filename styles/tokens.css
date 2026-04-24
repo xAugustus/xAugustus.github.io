@@ -1,0 +1,72 @@
+/* Design tokens — derived from extension styles/. Hardcoded hex from base.css.js + dark.css.js */
+
+:root,
+[data-theme="light"] {
+  /* Surfaces */
+  --bg: #ffffff;
+  --bg-elev: #f5f5f7;
+  --bg-elev-2: #f0f0f2;
+  --border: #d1d1d6;
+  --border-soft: #e5e5ea;
+
+  /* Text */
+  --text: #1d1d1f;
+  --text-2: #86868b;
+  --text-3: #aeaeb2;
+  --text-on-accent: #ffffff;
+
+  /* Brand / semantic */
+  --green: #34c759;
+  --green-hover: #2db550;
+  --red: #ff3b30;
+  --red-hover: #e63d33;
+  --blue: #007aff;
+  --orange: #ff9500;
+
+  /* Shadow */
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-2: 0 4px 16px rgba(0,0,0,0.06);
+  --shadow-3: 0 12px 36px rgba(0,0,0,0.10);
+}
+
+[data-theme="dark"] {
+  --bg: #000000;
+  --bg-elev: #1c1c1e;
+  --bg-elev-2: #2c2c2e;
+  --border: #3a3a3c;
+  --border-soft: #2c2c2e;
+
+  --text: #ffffff;
+  --text-2: #8e8e93;
+  --text-3: #636366;
+
+  --shadow-1: 0 1px 2px rgba(0,0,0,0.4);
+  --shadow-2: 0 4px 16px rgba(0,0,0,0.5);
+  --shadow-3: 0 12px 36px rgba(0,0,0,0.6);
+}
+
+:root {
+  /* Type */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Bodoni Moda', Georgia, serif;
+  --font-mono: 'SF Mono', Monaco, Consolas, monospace;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radii */
+  --radius-1: 6px;
+  --radius-2: 10px;
+  --radius-3: 14px;
+  --radius-4: 20px;
+
+  /* Layout */
+  --sidebar-w: 220px;
+  --content-max: 960px;
+}

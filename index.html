@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dewdrop</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&display=swap">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/views.css">
+
+  <script src="https://unpkg.com/xrpl@4.0.0/build/xrpl-latest-min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body data-theme="light">
+  <div id="app">
+    <aside id="sidebar">
+      <div class="sidebar-brand">Dewdrop</div>
+      <nav class="sidebar-nav">
+        <a href="#/" data-route="/" class="nav-item">Trending</a>
+        <a href="#/leaderboard" data-route="/leaderboard" class="nav-item">Leaderboard</a>
+        <a href="#/create" data-route="/create" class="nav-item">Create wave</a>
+        <a href="#/portfolio" data-route="/portfolio" class="nav-item">Portfolio</a>
+        <a href="#/wallet" data-route="/wallet" class="nav-item">Wallet</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="theme-toggle" class="icon-btn" title="Toggle theme">◐</button>
+        <div id="session-pill" class="session-pill">
+          <span class="session-dot"></span>
+          <span class="session-text">Locked</span>
+        </div>
+      </div>
+    </aside>
+
+    <main id="view-root">
+      <!-- Routed view renders here -->
+    </main>
+  </div>
+
+  <div id="toast-container"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
